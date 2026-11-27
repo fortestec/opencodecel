@@ -1,0 +1,6 @@
+{
+  "name": "OpenCode PC",
+  "description": "Cliente Android para usar o OpenCode remotamente via ngrok e baixar arquivos gerados no seu computador.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
